@@ -9,7 +9,7 @@
     "homepage": "https://github.com/antono/connect-cors",
     "repository": {
         "type": "git",
-        "url": "git://github.com/antono/connect-cors.git"
+        "url": "git+https://github.com/antono/connect-cors.git"
     },
     "main": "./lib/connect-cors.js",
     "engines": {
